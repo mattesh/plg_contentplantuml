@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="4.0" type="plugin" group="content" method="upgrade">
+	<name>plg_content_contentplantuml</name>
+	<!-- fill these out however you'd like -->
+	<author>Mattes H.</author>
+	<creationDate>July 2023</creationDate>
+	<copyright>Copyright (C) 2023 Mattes H.</copyright>
+	<license>GNU/GPL license: https://www.gnu.org/copyleft/gpl.html</license>
+	<authorEmail>mattes_h@gmx.net</authorEmail>
+	<authorUrl>www.todo.com</authorUrl>
+	<version>1.0.0</version>
+	<description>PLG_CONTENT_CONTENTPLANTUML_XML_DESCRIPTION</description>
+	<files>
+		<filename plugin="contentplantuml">contentplantuml.php</filename>
+		<file>readme.md</file>
+		<folder>language</folder>
+	</files>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_content_contentplantuml.sys.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_content_contentplantuml.ini</language>
+	</languages>
+</extension>
+
