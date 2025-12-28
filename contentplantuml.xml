@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension version="4.0" type="plugin" group="content" method="upgrade">
 	<name>plg_content_contentplantuml</name>
-	<!-- fill these out however you'd like -->
 	<author>Mattes H.</author>
-	<creationDate>July 2023</creationDate>
-	<copyright>Copyright (C) 2023 Mattes H.</copyright>
+	<creationDate>Dec. 2025</creationDate>
+	<copyright>Copyright (C) 2025 Mattes H.</copyright>
 	<license>GNU/GPL license: https://www.gnu.org/copyleft/gpl.html</license>
 	<authorEmail>mattes_h@gmx.net</authorEmail>
-	<authorUrl>www.todo.com</authorUrl>
-	<version>1.0.0</version>
-	<description>PLG_CONTENT_CONTENTPLANTUML_XML_DESCRIPTION</description>
+	<authorUrl>https://github.com/mattesh/plg_contentplantuml/</authorUrl>
+	<version>1.0.1</version>
+	<description>PLG_CONTENTPLANTUML_XML_DESCRIPTION</description>
 	<files>
 		<filename plugin="contentplantuml">contentplantuml.php</filename>
 		<file>readme.md</file>
@@ -18,6 +17,29 @@
 	<languages folder="language">
 		<language tag="en-GB">en-GB/en-GB.plg_content_contentplantuml.sys.ini</language>
 		<language tag="en-GB">en-GB/en-GB.plg_content_contentplantuml.ini</language>
+		<language tag="de-DE">de-DE/de-DE.plg_content_contentplantuml.sys.ini</language>
+		<language tag="de-DE">de-DE/de-DE.plg_content_contentplantuml.ini</language>
 	</languages>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="use_local_plantuml_generator"
+					type="integer"
+					label="PLG_CONTENT_CONTENTPLANTUML_USE_LOCAL_PLANTUML_GENERATOR"
+					description="PLG_CONTENT_CONTENTPLANTUML_USE_LOCAL_PLANTUML_GENERATOR_DESC"
+					default="0"
+					first="0"
+					last="1"
+					step="1"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" priority="1" name="plg_content_contentplantuml">
+			https://raw.githubusercontent.com/mattesh/plg_contentplantuml/refs/heads/master/updates/contentplantuml-stable.xml
+		</server>
+	</updateservers>
 </extension>
 
